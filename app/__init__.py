@@ -1,0 +1,1 @@
+"""GraphQL sample application."""
